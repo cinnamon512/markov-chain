@@ -10,7 +10,8 @@ using namespace std;
 #include <string>
 
 class markov {
-    public:
+
+public:
 
     int readWordsFromFile(string filename, string words[], int maxWords);
 
