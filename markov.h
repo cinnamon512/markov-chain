@@ -9,10 +9,6 @@ using namespace std;
 #include <iostream>
 #include <string>
 
-class markov {
-
-public:
-
     int readWordsFromFile(string filename, string words[], int maxWords);
 
     int buildMarkovChain(const string words[], int numWords, int order,
@@ -28,7 +24,6 @@ public:
                          int chainSize, int order, int numWords);
 
     string joinWords(const string words[], int startIndex, int count);
-};
 
 
 #endif //MARKOV_CHAIN_MARKOV_H

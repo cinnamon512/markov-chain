@@ -1,6 +1,5 @@
 #include <iostream>
 #include "markov.h"
-#include "markov.cpp"
 using namespace std;
 #include <fstream>
 
